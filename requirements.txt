@@ -1,0 +1,19 @@
+# Core GUI Framework
+PyQt5==5.15.9
+PyQtWebEngine==5.15.6
+
+# PDF Processing
+pikepdf==8.15.1
+PyMuPDF==1.23.8
+PyPDF2==3.0.1
+fpdf2==2.7.8
+
+# Image Processing
+Pillow==10.1.0
+
+# AI and LangChain (for PDF Reader feature)
+langchain==0.1.0
+openai==1.6.1
+python-dotenv==1.0.0
+chromadb==0.4.22
+tiktoken==0.5.2
